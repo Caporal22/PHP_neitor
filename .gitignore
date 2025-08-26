@@ -1,0 +1,72 @@
+# ==========================================
+# GitIgnore para proyectos PHP
+# ==========================================
+
+############################
+# Archivos del sistema
+############################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+############################
+# Dependencias y paquetes
+############################
+# Composer
+/vendor/
+/composer.phar
+/composer.lock
+
+# Node (si usas npm/webpack/laravel-mix/etc.)
+/node_modules/
+/package-lock.json
+/yarn.lock
+/pnpm-lock.yaml
+
+############################
+# Archivos de configuración
+############################
+# Entornos locales
+.env
+.env.local
+.env.*.local
+
+############################
+# Logs y cachés
+############################
+*.log
+*.cache
+*.tmp
+*.temp
+
+# Symfony / Laravel / otros frameworks
+/storage/
+bootstrap/cache/
+var/
+cache/
+logs/
+
+############################
+# IDEs y editores
+############################
+# PhpStorm
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+############################
+# Otros
+############################
+/public/storage
+/public/hot
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Configuración sensible 
+includes/database.php
+
